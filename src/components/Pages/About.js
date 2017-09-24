@@ -1,12 +1,12 @@
 import React, { Component } from 'react';
 
-import AppContainer from './AppContainer'
+import AppContainer from '../AppContainer'
 
-import '../styles/App.css';
+import '../../styles/App.css';
 
-import TwitterLogo from '../images/twitter.png'
-import GithubLogo from '../images/github.png'
-import GmailLogo from '../images/gmail.png'
+import TwitterLogo from '../../images/twitter.png'
+import GithubLogo from '../../images/github.png'
+import GmailLogo from '../../images/gmail.png'
 
 export default class About extends Component {
   render() {
